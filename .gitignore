@@ -1,0 +1,12 @@
+*.app/
+*.zip
+*.p12
+*.key
+*.crt
+*.cnf
+*keychain*
+.env
+.env.*
+.DS_Store
+~$*
+account-test.txt
